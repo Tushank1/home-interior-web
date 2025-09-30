@@ -1,0 +1,890 @@
+.home_outer_container {
+    display: flex;
+    width: 100vw;
+    height: 100%;
+    /* border: 1px solid red; */
+    padding-top: 70px;
+    flex-direction: column;
+
+    .home_banner_outer_container {
+        display: flex;
+        width: 100%;
+        height: 650px;
+        /* border: 1px solid black; */
+        justify-content: center;
+        align-items: center;
+
+        .home_banner_outer_container_inner {
+            display: flex;
+            width: 80%;
+            height: 90%;
+            /* border: 1px solid red; */
+            flex-direction: column;
+
+            .home_banner_outer_container_inner_top {
+                display: flex;
+                width: 100%;
+                height: 50%;
+                /* border: 1px solid black; */
+                flex-direction: row;
+
+                .home_banner_outer_container_inner_top_left {
+                    display: flex;
+                    height: 100%;
+                    width: 60%;
+                    /* border: 1px solid green; */
+                    flex-direction: column;
+
+                    .home_banner_outer_container_inner_top_left_top {
+                        display: flex;
+                        width: 100%;
+                        height: 40%;
+                        /* border: 1px solid red; */
+                        color: #5F564F;
+                        justify-content: center;
+                        align-items: center;
+                        font-size: 45px;
+                        margin-top: 40px;
+                    }
+
+                    .home_banner_outer_container_inner_top_left_bottom {
+                        display: flex;
+                        width: 100%;
+                        height: 40%;
+                        /* border: 1px solid red; */
+                        
+                        .home_banner_outer_container_inner_top_left_bottom_inner {
+                            display: flex;
+                            height: 100%;
+                            width: 72%;
+                            /* border: 1px solid black; */
+                            color: #545454;
+                            margin-left: 80px;
+                            letter-spacing: 0.5px;
+                            line-height: 22px;
+                            text-wrap: wrap;
+                        }
+                    }
+                }
+
+                .home_banner_outer_container_inner_top_right {
+                    display: flex;
+                    height: 100%;
+                    width: 40%;
+                    /* border: 1px solid green; */
+                    justify-content: center;
+                    align-items: center;
+
+                    .home_banner_outer_container_inner_top_right_inner {
+                        display: flex;
+                        width: 80%;
+                        height: 90%;
+                        /* border: 1px solid black; */
+                        background-image: url('/images/banner_one.png');
+                        background-repeat: no-repeat;
+                        background-size: contain;
+                        background-position: center;
+                        background-size: 400px 265px;
+                        border-radius: 3.164px;
+                    }
+                }
+            }
+
+            .home_banner_outer_container_inner_bottom {
+                display: flex;
+                width: 100%;
+                height: 50%;
+                /* border: 1px solid black; */
+                flex-direction: row;
+
+                .home_banner_outer_container_inner_bottom_left {
+                    display: flex;
+                    width: 55%;
+                    height: 100%;
+                    /* border: 1px solid red; */
+                    flex-direction: column;
+
+                    .home_banner_outer_container_inner_bottom_left_top {
+                        display: flex;
+                        width: 100%;
+                        height: 50%;
+                        /* border: 1px solid green; */
+
+                        .home_banner_outer_container_inner_bottom_left_top_inner {
+                            display: flex;
+                            width: 150px;
+                            height: 50px;
+                            border: 1px solid #4E443C;
+                            justify-content: center;
+                            align-items: center;
+                            color: #4E443C;
+                            box-shadow: 4px 4px 4px 0 rgba(0, 0, 0, 0.25);
+                            border-radius: 10px;
+                            margin-left: 70px;
+                            margin-top: 30px;
+                            cursor: pointer;
+                        }
+                    }
+
+                    .home_banner_outer_container_inner_bottom_left_bottom {
+                        display: flex;
+                        width: 100%;
+                        height: 35%;
+                        /* border: 1px solid green; */
+                        position: relative;
+
+                        .home_banner_outer_container_inner_bottom_left_bottom_inner {
+                            display: flex;
+                            width: 100%;
+                            height: 80px;
+                            /* border: 1px solid black; */
+                            bottom: 0;
+                            position: absolute;
+                            flex-direction: row;
+                            justify-content: space-between;
+
+                            .home_banner_outer_container_inner_bottom_left_bottom_inner_first {
+                                display: flex;
+                                height: 100%;
+                                width: 150px;
+                                /* border: 1px solid red; */
+                                flex-direction: column;
+                                margin-left: 70px;
+
+                                .home_banner_outer_container_inner_bottom_left_bottom_inner_first_top {
+                                    display: flex;
+                                    height: 70%;
+                                    width: 100%;
+                                    justify-content: center;
+                                    align-items: center;
+
+                                    h1 {
+                                        color: #545454;
+                                        font-size: 60px;
+                                        font-weight: 500;
+                                    }
+                                }
+
+                                .home_banner_outer_container_inner_bottom_left_bottom_inner_first_bottom {
+                                    display: flex;
+                                    height: 30%;
+                                    width: 100%;
+                                    justify-content: center;
+                                    align-items: center;
+                                    color: #545454;
+                                    margin-top: 5px;
+                                }
+                            }
+
+                            .home_banner_outer_container_inner_bottom_left_bottom_inner_second {
+                                display: flex;
+                                height: 100%;
+                                width: 150px;
+                                /* border: 1px solid red; */
+                                flex-direction: column;
+
+                                .home_banner_outer_container_inner_bottom_left_bottom_inner_second_top {
+                                    display: flex;
+                                    height: 70%;
+                                    width: 100%;
+                                    justify-content: center;
+                                    align-items: center;
+                                    
+                                    h1 {
+                                        color: #545454;
+                                        font-size: 60px;
+                                        font-weight: 500;
+                                    }
+                                }
+
+                                .home_banner_outer_container_inner_bottom_left_bottom_inner_second_bottom {
+                                    display: flex;
+                                    height: 30%;
+                                    width: 100%;
+                                    justify-content: center;
+                                    align-items: center;
+                                    color: #545454;
+                                    margin-top: 5px;
+                                }
+                            }
+
+                            .home_banner_outer_container_inner_bottom_left_bottom_inner_third {
+                                display: flex;
+                                height: 100%;
+                                width: 150px;
+                                /* border: 1px solid red; */
+                                flex-direction: column;
+
+                                .home_banner_outer_container_inner_bottom_left_bottom_inner_third_top {
+                                    display: flex;
+                                    height: 70%;
+                                    width: 100%;
+                                    justify-content: center;
+                                    align-items: center;
+
+                                    h1 {
+                                        color: #545454;
+                                        font-size: 60px;
+                                        font-weight: 500;
+                                    }
+                                }
+
+                                .home_banner_outer_container_inner_bottom_left_bottom_inner_third_bottom {
+                                    display: flex;
+                                    height: 30%;
+                                    width: 100%;
+                                    justify-content: center;
+                                    align-items: center;
+                                    color: #545454;
+                                    margin-top: 5px;
+                                }
+                            }
+                        }
+                    }
+                }
+
+                .home_banner_outer_container_inner_bottom_right {
+                    display: flex;
+                    width: 45%;
+                    height: 100%;
+                    /* border: 1px solid red; */
+
+                    .home_banner_outer_container_inner_bottom_right_lower {
+                        display: flex;
+                        width: 25%;
+                        height: 40%;
+                        border: 1.682px solid #1F1F1F;
+                        border-radius: 3.164px;
+                        z-index: 1;
+                        position: relative;
+                    }
+
+                    .home_banner_outer_container_inner_bottom_right_upper {
+                        display: flex;
+                        width: 400px;
+                        height: 260px;
+                        /* border: 1px solid red; */
+                        z-index: 8;
+                        background-image: url('/images/banner_two.png');
+                        background-repeat: no-repeat;
+                        background-size: contain;
+                        background-position: center;
+                        background-size: 380px 250px;
+                        border-radius: 3.164px;
+                        margin-left: 15px;
+                        margin-top: 18px;
+                        position: absolute;
+                    }
+                }
+            }
+        }
+    }
+
+    .home_service_header_outer_container {
+        display: flex;
+        width: 100%;
+        height:310px;
+        /* border: 1px solid red; */
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+
+        .home_service_header_outer_container_inner_top {
+            display: flex;
+            width: 80%;
+            height: 80px;
+            /* border: 1px solid black; */
+            flex-direction: row;
+            align-items: center;
+            gap: 10px;
+
+            .home_service_header_outer_container_inner_top_left {
+                display: flex;
+                width: 80px;
+                /* height: 1px; */
+                border: 1.5px solid black;
+            }
+
+            .home_service_header_outer_container_inner_top_right {
+                display: flex;
+                width: 300px;
+                height: 100%;
+                /* border: 1px solid green; */
+                justify-content: center;
+                align-items: center;
+                letter-spacing: 0.5px;
+
+                h1 {
+                    font-size: 50px;
+                   color:  #1F1F1F;
+                }
+            }
+        }
+
+        .home_service_header_outer_container_inner_bottom {
+            display: flex;
+            width: 80%;
+            height: 200px;
+            /* border: 1px solid green; */
+            flex-direction: row;
+            gap: 10px;
+            justify-content: center;
+
+            .home_service_header_outer_container_inner_bottom_first {
+                display: flex;
+                height: 100%;
+                width: 400px;
+                /* border: 1px solid red; */
+                flex-direction: row;
+
+                .home_service_header_outer_container_inner_bottom_first_left {
+                    display: flex;
+                    height: 100px;
+                    width: 100px;
+                    /* border: 1px solid black; */
+                    background-image: url('/images/lightning_design.png');
+                    background-repeat: no-repeat;
+                    background-size: contain;
+                    background-position: center;
+                    background-size: 50px 50px;
+                    border-radius: 3.164px;
+                }
+
+                .home_service_header_outer_container_inner_bottom_first_right {
+                    display: flex;
+                    height: 100%;
+                    width: calc((100% - 100px));
+                    /* border: 1px solid black; */
+                    flex-direction: column;
+
+                    .home_service_header_outer_container_inner_bottom_first_right_top {
+                        display: flex;
+                        width: 100%;
+                        height: 30%;
+                        /* border: 1px solid red; */
+                        align-items: center;
+                        
+                        h3 {
+                            font-size: 20px;
+                            letter-spacing: 0.5px;
+                            color: #1F1F1F;
+                        }
+                    }
+
+                    .home_service_header_outer_container_inner_bottom_first_right_bottom {
+                        display: flex;
+                        width: 100%;
+                        height: 70%;
+                        /* border: 1px solid red; */
+                        line-height: 21px;
+                        text-wrap: wrap;
+                        letter-spacing: 0.5px;
+                        color: #545454;
+                    }
+                }
+            }
+
+            .home_service_header_outer_container_inner_bottom_second {
+                display: flex;
+                height: 100%;
+                width: 400px;
+                /* border: 1px solid red; */
+                flex-direction: row; 
+
+                .home_service_header_outer_container_inner_bottom_second_left {
+                    display: flex;
+                    height: 100px;
+                    width: 100px;
+                    /* border: 1px solid black; */
+                    background-image: url('/images/interior_design.png');
+                    background-repeat: no-repeat;
+                    background-size: contain;
+                    background-position: center;
+                    background-size: 50px 50px;
+                    border-radius: 3.164px;
+                }
+
+                .home_service_header_outer_container_inner_bottom_second_right {
+                    display: flex;
+                    height: 100%;
+                    width: calc((100% - 100px));
+                    /* border: 1px solid black; */
+                    flex-direction: column;
+
+                    .home_service_header_outer_container_inner_bottom_second_right_top {
+                        display: flex;
+                        width: 100%;
+                        height: 30%;
+                        /* border: 1px solid red; */
+                        align-items: center;
+                        
+                        h3 {
+                            font-size: 20px;
+                            letter-spacing: 0.5px;
+                            color: #1F1F1F;
+                        }
+                    }
+
+                    .home_service_header_outer_container_inner_bottom_second_right_bottom {
+                        display: flex;
+                        width: 100%;
+                        height: 70%;
+                        /* border: 1px solid red; */
+                        line-height: 21px;
+                        text-wrap: wrap;
+                        letter-spacing: 0.5px;
+                        color: #545454;
+                    }
+                }
+            }
+
+            .home_service_header_outer_container_inner_bottom_third {
+                display: flex;
+                height: 100%;
+                width: 400px;
+                /* border: 1px solid red; */
+                flex-direction: row;
+
+                .home_service_header_outer_container_inner_bottom_third_left {
+                    display: flex;
+                    height: 100px;
+                    width: 100px;
+                    /* border: 1px solid black; */
+                    background-image: url('/images/outdoor_design.png');
+                    background-repeat: no-repeat;
+                    background-size: contain;
+                    background-position: center;
+                    background-size: 50px 50px;
+                    border-radius: 3.164px;
+                }
+
+                .home_service_header_outer_container_inner_bottom_third_right {
+                    display: flex;
+                    height: 100%;
+                    width: calc((100% - 100px));
+                    /* border: 1px solid black; */
+                    flex-direction: column;
+
+                    .home_service_header_outer_container_inner_bottom_third_right_top {
+                        display: flex;
+                        width: 100%;
+                        height: 30%;
+                        /* border: 1px solid red; */
+                        align-items: center;
+                        
+                        h3 {
+                            font-size: 20px;
+                            letter-spacing: 0.5px;
+                            color: #1F1F1F;
+                        }
+                    }
+                    
+                    .home_service_header_outer_container_inner_bottom_third_right_bottom {
+                        display: flex;
+                        width: 100%;
+                        height: 70%;
+                        /* border: 1px solid red; */
+                        line-height: 21px;
+                        text-wrap: wrap;
+                        letter-spacing: 0.5px;
+                        color: #545454;
+                    }
+                }
+            }
+        }
+    }
+
+    .home_design_your_dream_outer_container {
+        display: flex;
+        width: 100%;
+        height: 430px;
+        /* border: 1px solid black; */
+        margin-top: 20px;
+        justify-content: center;
+
+        .home_design_your_dream_outer_container_inner {
+            display: flex;
+            width: 80%;
+            height: 100%;
+            /* border: 1px solid red; */
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: center;
+
+            .home_design_your_dream_outer_container_inner_left {
+                display: flex;
+                height: 100%;
+                width: 46%;
+                /* border: 1px solid black; */
+                background-image: url('/images/design_your_dream.png');
+                background-repeat: no-repeat;
+                background-size: contain;
+                background-position: center;
+                background-size: 580px 425px;
+                border-radius: 3.164px;
+            }
+
+            .home_design_your_dream_outer_container_inner_right {
+                display: flex;
+                height: 80%;
+                width: 50%;
+                /* border: 1px solid black;  */
+                flex-direction: column;
+
+                .home_design_your_dream_outer_container_inner_right_top {
+                    display: flex;
+                    width: 100%;
+                    height: 70%;
+                    /* border: 1px solid red; */
+                    flex-direction: column;
+
+                    .home_design_your_dream_outer_container_inner_right_top_top {
+                        display: flex;
+                        width: 100%;
+                        height: 50%;
+                        /* border: 1px solid green; */
+                        justify-content: center;
+                        align-items: center;
+                        text-wrap: wrap;
+
+                        h1 {
+                            font-size: 55px;
+                            color: #1F1F1F;
+                            font-weight: 540;
+                        }
+                    }
+
+                    .home_design_your_dream_outer_container_inner_right_top_bottom {
+                        display: flex;
+                        width: 100%;
+                        height: 30%;
+                        /* border: 1px solid green; */
+                        color: #545454;
+                        text-wrap: wrap;
+                        line-height: 20px;
+                        letter-spacing: 0.5px;
+                        word-spacing: 1px;
+                        padding-top: 18px;
+                    }
+                }
+
+                .home_design_your_dream_outer_container_inner_right_bottom {
+                    display: flex;
+                    width: 100%;
+                    height: 30%;
+                    /* border: 1px solid red; */
+                    flex-direction: column;
+
+                    .home_design_your_dream_outer_container_inner_right_bottom_top {
+                        display: flex;
+                        width: 100%;
+                        height: 60px;
+                        /* border: 1px solid green; */
+                        flex-direction: row;
+                        justify-content: space-between;
+                        border-bottom: 1px solid #DADADA;
+
+                        .home_design_your_dream_outer_container_inner_right_bottom_top_left {
+                            display: flex;
+                            width: 60%;
+                            height: 100%;
+                            align-items: center;
+                            font-weight: 600;
+                            color: #1F1F1F;
+                            font-size: 18px;
+                        }
+
+                        .home_design_your_dream_outer_container_inner_right_bottom_top_right {
+                            display: flex;
+                            align-items: center;
+                            justify-content: center;
+                            width: 60px;
+                            height: 100%;
+                            /* border: 1px solid red; */
+                            cursor: pointer;
+
+                            .home_design_your_dream_outer_container_inner_right_bottom_top_right_icon {
+                                font-size: 30px;
+                            }
+                        }
+                    }
+
+                    .home_design_your_dream_outer_container_inner_right_bottom_bottom {
+                        display: flex;
+                        width: 100%;
+                        height: 60px;
+                        /* border: 1px solid green; */
+                        flex-direction: row;
+                        justify-content: space-between;
+                        border-bottom: 1px solid #DADADA;
+
+                        .home_design_your_dream_outer_container_inner_right_bottom_bottom_left {
+                            display: flex;
+                            width: 60%;
+                            height: 100%;
+                            align-items: center;
+                            font-weight: 600;
+                            color: #1F1F1F;
+                            font-size: 18px;
+                        }
+
+                        .home_design_your_dream_outer_container_inner_right_bottom_bottom_right {
+                            display: flex;
+                            align-items: center;
+                            justify-content: center;
+                            width: 60px;
+                            height: 100%;
+                            /* border: 1px solid red; */
+                            cursor: pointer;
+
+                            .home_design_your_dream_outer_container_inner_right_bottom_bottom_right_icon {
+                                font-size: 30px;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    .home_steps_outer_container {
+        display: flex;
+        width: 100%;
+        height: 520px;
+        /* border: 1px solid red; */
+        margin-top: 40px;
+        justify-content: center;
+        margin-bottom: 40px;
+
+        .home_steps_outer_container_inner {
+            display: flex;
+            width: 80%;
+            height: 100%;
+            /* border: 1px solid black; */
+            flex-direction: row;
+            justify-content: space-between;
+
+            .home_steps_outer_container_inner_left {
+                display: flex;
+                width: 50%;
+                height: 100%;
+                /* border: 1px solid red; */
+                flex-direction: column;
+
+                .home_steps_outer_container_inner_left_top {
+                    display: flex;
+                    width: 100%;
+                    height: 120px;
+                    /* border: 1px solid black; */
+                    color: #1F1F1F;
+                    letter-spacing: 0.5px;
+
+                    h1 {
+                        font-size: 45px;
+                    }
+                }
+
+                .home_steps_outer_container_inner_left_bottom {
+                    display: flex;
+                    width: 100%;
+                    height: calc(100% - 120px);
+                    /* border: 1px solid red; */
+                    flex-direction: row;
+
+                    .home_steps_outer_container_inner_left_bottom_left {
+                        display: flex;
+                        width: 100px;
+                        height: 380px;
+                        /* border: 1px solid black; */
+                        flex-direction: column;
+                        align-items: center;
+                        justify-content: space-around;
+
+                        .home_steps_outer_container_inner_left_bottom_left_first {
+                            display: flex;
+                            width: 50px;
+                            height: 50px;
+                            /* border: 1px solid black; */
+                            align-items: center;
+                            justify-content: center;
+                            border-radius: 50%;
+                            background-color: black;
+
+                            .home_steps_outer_container_inner_left_bottom_left_first_icon {
+                                color: white;
+                                font-size: 18px;
+                            }
+                        }
+
+                        .home_steps_outer_container_inner_left_bottom_left_second {
+                            display: flex;
+                            /* width: 50px; */
+                            height: 50px;
+                            border: 1px solid #9B9B9B;
+                        }
+
+                        .home_steps_outer_container_inner_left_bottom_left_third {
+                            display: flex;
+                            width: 50px;
+                            height: 50px;
+                            /* border: 1px solid black; */
+                            align-items: center;
+                            justify-content: center;
+                            background-color: black;
+                            border-radius: 50%;
+
+                            .home_steps_outer_container_inner_left_bottom_left_third_icon {
+                                color: white;
+                                font-size: 22px;
+                            }
+                        }
+
+                        .home_steps_outer_container_inner_left_bottom_left_fourth {
+                            display: flex;
+                            /* width: 50px; */
+                            height: 50px;
+                            border: 1px solid #9B9B9B;
+                        }
+
+                        .home_steps_outer_container_inner_left_bottom_left_five {
+                            display: flex;
+                            width: 50px;
+                            height: 50px;
+                            /* border: 1px solid black; */
+                            justify-content: center;
+                            align-items: center;
+                            border-radius: 50%;
+                            background-color: black;
+
+                            .home_steps_outer_container_inner_left_bottom_left_five_icon {
+                                color: white;
+                                font-size: 16px;
+                            }
+                        }
+
+                    }
+
+                    .home_steps_outer_container_inner_left_bottom_rigth {
+                        display: flex;
+                        width: calc(100% - 100px);
+                        height: 100%;
+                        /* border: 1px solid black; */
+                        flex-direction: column;
+
+                        .home_steps_outer_container_inner_left_bottom_rigth_top {
+                            display: flex;
+                            width: 100%;
+                            height: 110px;
+                            /* border: 1px solid red; */
+                            flex-direction: column;
+                            margin-top: 10px;
+
+                            .home_steps_outer_container_inner_left_bottom_rigth_top_top {
+                                display: flex;
+                                width: 100%;
+                                height: 50%;
+                                /* border: 1px solid black; */
+                                color: #1F1F1F;
+                                align-items: center;
+                                letter-spacing: 0.5px;
+
+                                h3 {
+                                    font-size: 23px;
+                                    font-weight: 800;
+                                }
+                            }
+
+                            .home_steps_outer_container_inner_left_bottom_rigth_top_bottom {
+                                display: flex;
+                                width: 100%;
+                                height: 50%;
+                                /* border: 1px solid black; */
+                                color: #545454;
+                                letter-spacing: 0.5px;
+                            }
+                        }
+
+                        .home_steps_outer_container_inner_left_bottom_rigth_mid {
+                            display: flex;
+                            width: 100%;
+                            height: 110px;
+                            /* border: 1px solid red; */
+                            flex-direction: column;
+                            margin-top: 45px;
+
+                            .home_steps_outer_container_inner_left_bottom_rigth_mid_top {
+                                display: flex;
+                                width: 100%;
+                                height: 50%;
+                                /* border: 1px solid black; */
+                                color: #1F1F1F;
+                                align-items: center;
+                                letter-spacing: 0.5px;
+
+                                h3 {
+                                    font-size: 23px;
+                                    font-weight: 800;
+                                }
+                            }
+
+                            .home_steps_outer_container_inner_left_bottom_rigth_mid_bottom {
+                                display: flex;
+                                width: 100%;
+                                height: 50%;
+                                /* border: 1px solid black; */
+                                color: #545454;
+                                letter-spacing: 0.5px;
+                            }
+                        }
+
+                        .home_steps_outer_container_inner_left_bottom_rigth_bottom {
+                            display: flex;
+                            width: 100%;
+                            height: 80px;
+                            /* border: 1px solid red; */
+                            flex-direction: column;
+                            margin-top: 50px;
+
+                            .home_steps_outer_container_inner_left_bottom_rigth_bottom_top {
+                                display: flex;
+                                width: 100%;
+                                height: 50%;
+                                /* border: 1px solid black; */
+                                color: #1F1F1F;
+                                align-items: center;
+                                letter-spacing: 0.5px;
+
+                                h3 {
+                                    font-size: 23px;
+                                    font-weight: 800;
+                                }
+                            }
+
+                            .home_steps_outer_container_inner_left_bottom_rigth_bottom_bottom {
+                                display: flex;
+                                width: 100%;
+                                height: 50%;
+                                /* border: 1px solid black; */
+                                color: #545454;
+                                letter-spacing: 0.5px;
+                            }
+                        }
+                    }
+                }
+            }
+
+            .home_steps_outer_container_inner_right {
+                display: flex;
+                width: 45%;
+                height: 100%;
+                /* border: 1px solid red; */
+                background-image: url('/images/three_steps.jpg');
+                background-repeat: no-repeat;
+                background-size: contain;
+                background-position: center;
+                background-size: 590px 500px;
+                border-radius: 3.164px;
+            }
+        }
+    }
+}

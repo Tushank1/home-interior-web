@@ -1,0 +1,153 @@
+.sign_container {
+    display: flex;
+    height: 99.7vh;
+    width: 99.9vw;
+    /* border: 0.5px solid red; */
+
+    .sign_left_container {
+        background-image: url('/images/dln_logo.png');
+        background-repeat: no-repeat;
+        /* background-size: contain; */
+        background-position: center;
+        background-size: 500px 250px; /* width height */
+        background-color: #d3f0ff;
+        display: flex;
+        width: 50%;
+        height: 100vh;
+        /* border: 1px solid black; */
+    }
+
+    .sign_right_container {
+        display: flex;
+        width: 50%;
+        height: 100vh;
+        /* border: 1px solid red; */
+        justify-content: center;
+
+        .sign_right_container_outer {
+            display: flex;
+            height: 100%;
+            width: 50%;
+            /* border: 1px solid black; */
+            flex-direction: column;
+
+            .sign_right_container_outer_inner_first {
+                display: flex;
+                margin-top: 10px;
+                width: 100%;
+                height: 50px;
+                /* border: 1px solid red; */
+                justify-content: center;
+                align-items: center;
+                color: #45beff;
+                letter-spacing: 0.5px;
+            }
+
+            .sign_right_container_outer_inner_second {
+                display: flex;
+                width: 100%;
+                height: 470px;
+                /* border: 1px solid red; */
+                margin-top: 30px;
+                flex-direction: column;
+
+                .sign_right_container_outer_inner_second_first {
+                    display: flex;
+                    width: 100%;
+                    height: 80%;
+                    /* border: 1px solid black; */
+                    flex-direction: column;
+
+                    .sign_right_container_outer_inner_second_first_top {
+                        display: flex;
+                        width: 100%;
+                        height: 50%;
+                        /* border: 1px solid red; */
+                        justify-content: center;
+                        /* align-items: center; */
+                        flex-direction: column;
+                        
+                        .sign_right_container_outer_inner_second_first_top_input {
+                            margin-top: 5px;
+                            width: 90%;
+                            padding-left: 1rem;  
+                            padding-right: 1rem;
+                            padding-top: 0.7rem; 
+                            padding-bottom: 0.7rem;
+                            border: none;
+                            border-radius: 1.5rem;
+                            background-color: #9eddfe; 
+                            outline: none;
+                        }
+                    }
+
+                    .sign_right_container_outer_inner_second_first_bottom {
+                        display: flex;
+                        width: 100%;
+                        height: 50%;
+                        /* border: 1px solid red; */
+                        justify-content: center;
+                        flex-direction: column;
+
+                        .sign_right_container_outer_inner_second_first_bottom_input {
+                            margin-top: 5px;
+                            width: 90%;
+                            padding-left: 1rem; 
+                            padding-right: 1rem;
+                            padding-top: 0.7rem;
+                            padding-bottom: 0.7rem;
+                            border: none;
+                            border-radius: 1.5rem; 
+                            background-color: #9eddfe;
+                            outline: none;
+                        }
+                    }
+                }
+
+                .sign_right_container_outer_inner_second_second {
+                    display: flex;
+                    width: 100%;
+                    height: 20%;
+                    /* border: 1px solid black; */
+                    justify-content: center;
+                    align-items: center;
+
+                    .sign_right_container_outer_inner_second_second_inner {
+                        display: flex;
+                        width: 40%;
+                        height: 40px;
+                        justify-content: center;
+                        align-items: center;
+                        border-radius: 20px;
+                        background-color: #45beff;
+                        border: 1px solid #45beff;
+
+                        h3 {
+                            font-size: 21px;
+                        }
+                    }
+                }
+            }
+
+            .sign_right_container_outer_inner_fourth {
+                display: flex;
+                margin-top: auto;
+                margin-bottom: 20px;
+                width: 100%;
+                height: 20px;
+                /* border: 1px solid red; */
+                justify-content: center;
+                align-items: center;
+                letter-spacing: 0.5px;
+
+                .sign_right_container_outer_inner_fourth_inner {
+                    display: flex;
+                    margin-left: 5px;
+                    color: #45beff;
+                    cursor: pointer;
+                    text-decoration: none;
+                }
+            }
+        }
+    }
+}
