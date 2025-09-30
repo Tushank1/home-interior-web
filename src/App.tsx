@@ -4,6 +4,7 @@ import Sign from './pages/Auth/Sign_up';
 import Home from './pages/Home/Home';
 import NotFound from './pages/NotFound';
 import "./App.css"
+import Footer from './components/Footer';
 
 const App = () => {
   return (
@@ -12,6 +13,7 @@ const App = () => {
           <Route path='/' element={<Home />} />
           <Route path='/auth/login' element={<Login />} />
           <Route path='/auth/sign-up' element={<Sign />} />
+          <Route path='/footer' element={<Footer />} />
           <Route path="*" element={<NotFound />} />
       </Routes>
     </BrowserRouter>

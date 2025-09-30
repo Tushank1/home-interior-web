@@ -4,6 +4,8 @@ import { MdArrowRightAlt } from "react-icons/md";
 import { LuRocket } from "react-icons/lu";
 import { HiOutlineLightBulb } from "react-icons/hi";
 import { SiTicktick } from "react-icons/si";
+import { LuMail } from "react-icons/lu";
+import Footer from "../../components/Footer";
 
 const Home = () => {
   return (
@@ -20,7 +22,7 @@ const Home = () => {
               <div className="home_banner_outer_container_inner_top_left_bottom">
                 <div className="home_banner_outer_container_inner_top_left_bottom_inner">
                   Step into a world where the art of Interior Design is meticulously crafted to bring together timeless elegance and cutting-edge 
-modern Innovation, Allowing you to transform your living spaces into the epitome of luxury and sophistication
+modern Innovation, Allowing you to transform your living spaces into the epitome of luxury and sophistication.
                 </div>
               </div>
             </div>
@@ -142,7 +144,33 @@ modern Innovation, Allowing you to transform your living spaces into the epitome
           <div className="home_steps_outer_container_inner_right"></div>
         </div>
       </div>
+      <div className="home_subscription_outer_container">
+        <div className="home_subscription_outer_container_inner">
+          <div className="home_subscription_outer_container_inner_top">
+            <div className="home_subscription_outer_container_inner_top_inner"><h1>Subscribe to Our Newsletter for Design Insights</h1></div>
+          </div>
+          <div className="home_subscription_outer_container_inner_bottom">
+            <div className="home_subscription_outer_container_inner_bottom_inner">Be the first to discover trends, inspirations, and special offers as we bring the world of design directly to your inbox</div>
+          </div>
+        </div>
+      </div>
+      <div className="home_email_outer_container">
+        <div className="home_email_outer_container_inner">
+          <div className="home_email_outer_container_inner_first"><LuMail className="home_email_outer_container_inner_first_icon"/></div>
+          <div className="home_email_outer_container_inner_second">
+            <input
+              type="email"
+              placeholder="Enter your email"
+              className="home_email_outer_container_inner_second_input"
+            />
+          </div>
+          <div className="home_email_outer_container_inner_third">
+            <div className="home_email_outer_container_inner_third_inner">Subscribe</div>
+          </div>
+        </div>
+      </div>
     </div>
+    <Footer />
     </>
   )
 }

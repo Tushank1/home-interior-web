@@ -38,13 +38,17 @@
                     .home_banner_outer_container_inner_top_left_top {
                         display: flex;
                         width: 100%;
-                        height: 40%;
+                        height: 47%;
                         /* border: 1px solid red; */
                         color: #5F564F;
-                        justify-content: center;
+                        /* justify-content: center;     */
                         align-items: center;
-                        font-size: 45px;
-                        margin-top: 40px;
+                        margin-top: 15px;
+
+                        h1 {
+                            font-size: 120px;
+                        }
+                        
                     }
 
                     .home_banner_outer_container_inner_top_left_bottom {
@@ -56,20 +60,21 @@
                         .home_banner_outer_container_inner_top_left_bottom_inner {
                             display: flex;
                             height: 100%;
-                            width: 72%;
+                            width: 77%;
                             /* border: 1px solid black; */
                             color: #545454;
-                            margin-left: 80px;
+                            /* margin-left: 20px; */
                             letter-spacing: 0.5px;
-                            line-height: 22px;
+                            line-height: 27px;
                             text-wrap: wrap;
+                            font-size: 20px;
                         }
                     }
                 }
 
                 .home_banner_outer_container_inner_top_right {
                     display: flex;
-                    height: 100%;
+                    height: 97%;
                     width: 40%;
                     /* border: 1px solid green; */
                     justify-content: center;
@@ -78,13 +83,13 @@
                     .home_banner_outer_container_inner_top_right_inner {
                         display: flex;
                         width: 80%;
-                        height: 90%;
+                        height: 100%;
                         /* border: 1px solid black; */
                         background-image: url('/images/banner_one.png');
                         background-repeat: no-repeat;
                         background-size: contain;
                         background-position: center;
-                        background-size: 400px 265px;
+                        background-size: 500px 290px;
                         border-radius: 3.164px;
                     }
                 }
@@ -120,7 +125,7 @@
                             color: #4E443C;
                             box-shadow: 4px 4px 4px 0 rgba(0, 0, 0, 0.25);
                             border-radius: 10px;
-                            margin-left: 70px;
+                            /* margin-left: 70px; */
                             margin-top: 30px;
                             cursor: pointer;
                         }
@@ -128,9 +133,9 @@
 
                     .home_banner_outer_container_inner_bottom_left_bottom {
                         display: flex;
-                        width: 100%;
+                        width: 90%;
                         height: 35%;
-                        /* border: 1px solid green; */
+                        /* border: 1px solid green;     */
                         position: relative;
 
                         .home_banner_outer_container_inner_bottom_left_bottom_inner {
@@ -149,7 +154,7 @@
                                 width: 150px;
                                 /* border: 1px solid red; */
                                 flex-direction: column;
-                                margin-left: 70px;
+                                /* margin-left: 70px; */
 
                                 .home_banner_outer_container_inner_bottom_left_bottom_inner_first_top {
                                     display: flex;
@@ -261,18 +266,18 @@
 
                     .home_banner_outer_container_inner_bottom_right_upper {
                         display: flex;
-                        width: 400px;
-                        height: 260px;
+                        width: 500px;
+                        height: 270px;
                         /* border: 1px solid red; */
                         z-index: 8;
                         background-image: url('/images/banner_two.png');
                         background-repeat: no-repeat;
                         background-size: contain;
                         background-position: center;
-                        background-size: 380px 250px;
+                        background-size: 500px 270px;
                         border-radius: 3.164px;
                         margin-left: 15px;
-                        margin-top: 18px;
+                        margin-top: 15px;
                         position: absolute;
                     }
                 }
@@ -497,9 +502,9 @@
     .home_design_your_dream_outer_container {
         display: flex;
         width: 100%;
-        height: 430px;
+        height: 530px;
         /* border: 1px solid black; */
-        margin-top: 20px;
+        margin-top: 10px;
         justify-content: center;
 
         .home_design_your_dream_outer_container_inner {
@@ -520,7 +525,7 @@
                 background-repeat: no-repeat;
                 background-size: contain;
                 background-position: center;
-                background-size: 580px 425px;
+                background-size: 710px 530px;
                 border-radius: 3.164px;
             }
 
@@ -652,9 +657,8 @@
         width: 100%;
         height: 520px;
         /* border: 1px solid red; */
-        margin-top: 40px;
+        margin-top: 80px;
         justify-content: center;
-        margin-bottom: 40px;
 
         .home_steps_outer_container_inner {
             display: flex;
@@ -882,9 +886,155 @@
                 background-repeat: no-repeat;
                 background-size: contain;
                 background-position: center;
-                background-size: 590px 500px;
+                background-size: 690px 530px;
                 border-radius: 3.164px;
             }
         }
+    }
+
+    .home_subscription_outer_container {
+        display: flex;
+        width: 100%;
+        height: 280px;
+        /* border: 1px solid red; */
+        justify-content: center;
+        margin-top: 80px;
+
+        .home_subscription_outer_container_inner {
+            display: flex;
+            width: 80%;
+            height: 100%;
+            /* border: 1px solid black; */
+            flex-direction: column;
+
+            .home_subscription_outer_container_inner_top {
+                display: flex;
+                width: 100%;
+                height: 70%;
+                /* border: 1px solid darkred; */
+                align-items: center;
+                justify-content: center;
+
+                .home_subscription_outer_container_inner_top_inner {
+                    display: flex;
+                    height: 100%;
+                    width: 60%;
+                    /* border: 1px solid black; */
+                    color: #1F1F1F;
+                    justify-content: center;
+                    align-items: center;
+                    text-align: center;
+
+                    h1 {
+                        font-size: 70px;
+                    }
+                }
+            }
+
+            .home_subscription_outer_container_inner_bottom {
+                display: flex;
+                width: 100%;
+                height: 30%;
+                /* border: 1px solid darkred; */
+                align-items: center;
+                justify-content: center;
+
+                .home_subscription_outer_container_inner_bottom_inner {
+                    display: flex;
+                    width: 45%;
+                    height: 100%;
+                    /* border: 1px solid black; */
+                    color: #545454;
+                    text-align: center;
+                    justify-content: center;
+                    /* align-items: center; */
+                    font-size: 20px;
+                }
+            }
+        }
+    }
+
+    .home_email_outer_container {
+        display: flex;
+        width: 100%;
+        height: 80px;
+        /* border: 1px solid black; */
+        justify-content: center;
+        align-items: center;
+        margin-top: 40px;
+
+        .home_email_outer_container_inner {
+            display: flex;
+            height: 100%;
+            width: 60%;
+            /* border: 1px solid red; */
+            background-color: #FFFFFF;
+            box-shadow: 0px 10.665138244628906px 106.6513900756836px rgba(0, 0, 0, 0.14);
+            border-radius: 4.27px;
+            flex-direction: row;
+            gap: 10px;
+
+            .home_email_outer_container_inner_first {
+                display: flex;
+                height: 100%;
+                width: 100px;
+                /* border: 1px solid black; */
+                justify-content: right;
+                align-items: center;
+
+                .home_email_outer_container_inner_first_icon {
+                    color: #8C8C8C;
+                    font-size: 25px;
+                }
+            }
+
+            .home_email_outer_container_inner_second {
+                display: flex;
+                height: 100%;
+                width:60%;
+                /* border: 1px solid black; */
+                align-items: center;
+                padding: 0 10px;
+
+                .home_email_outer_container_inner_second_input {
+                    width: 100%;
+                    height: 65%;
+                    border: none;
+                    outline: none;
+                    font-size: 18px;
+                    color: #1F1F1F;
+                    background-color: transparent;
+
+                    &::placeholder {
+                    color: #8C8C8C;
+                    }
+                }
+
+            }
+            .home_email_outer_container_inner_third {
+                display: flex;
+                height: 100%;
+                width: 29%;
+                /* border: 1px solid black; */
+                align-items: center;
+                justify-content: center;
+
+                .home_email_outer_container_inner_third_inner {
+                    display: flex;
+                    width: 90%;
+                    height: 90%;
+                    cursor: pointer;
+                    /* border: 1px solid black; */
+                    color: white;
+                    background-color: #1F1F1F;
+                    border-radius: 4.27px;
+                    align-items: center;
+                    justify-content: center;
+                    word-wrap: break-word;
+                    font-size: 25px;
+                }
+            }
+        }
+
     }
 }
