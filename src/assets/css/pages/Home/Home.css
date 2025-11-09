@@ -41,12 +41,11 @@
                         height: 47%;
                         /* border: 1px solid red; */
                         color: #5F564F;
-                        /* justify-content: center;     */
                         align-items: center;
                         margin-top: 15px;
 
                         h1 {
-                            font-size: 120px;
+                            font-size: 100px;
                         }
                         
                     }
@@ -266,7 +265,7 @@
 
                     .home_banner_outer_container_inner_bottom_right_upper {
                         display: flex;
-                        width: 500px;
+                        width: 380px;
                         height: 270px;
                         /* border: 1px solid red; */
                         z-index: 8;
@@ -274,7 +273,7 @@
                         background-repeat: no-repeat;
                         background-size: contain;
                         background-position: center;
-                        background-size: 500px 270px;
+                        background-size: 380px 270px;
                         border-radius: 3.164px;
                         margin-left: 15px;
                         margin-top: 15px;
@@ -926,7 +925,7 @@
                     text-align: center;
 
                     h1 {
-                        font-size: 70px;
+                        font-size: 60px;
                     }
                 }
             }
@@ -961,7 +960,8 @@
         /* border: 1px solid black; */
         justify-content: center;
         align-items: center;
-        margin-top: 40px;
+        /* margin-top: 40px; */
+        margin: 40px 0px;
 
         .home_email_outer_container_inner {
             display: flex;
